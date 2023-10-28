@@ -12,3 +12,6 @@
 * java 코드 컨벤션
 * [git 커밋 컨벤션이란?](https://re-decor5213.tistory.com/67) - [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153#goals)
 * 주석은 어디까지 그리고 어떻게 달아야할까? - [자바 코딩 규칙](https://myeonguni.tistory.com/1596)
+
+#### 🍎기능 2. 경주차 별로 랜덤 숫자를 뽑기
+* static의 기능은?
