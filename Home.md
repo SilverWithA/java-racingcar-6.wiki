@@ -20,7 +20,7 @@
 * 주석은 어디까지 그리고 어떻게 달아야할까? - [자바 코딩 규칙](https://myeonguni.tistory.com/1596)
 
 #### 🍎기능 2. 경주차 별로 랜덤 숫자를 뽑기
-* static의 기능은?
+*[ static 키워드의 정확한 의미](https://re-decor5213.tistory.com/68)
 
 
 
