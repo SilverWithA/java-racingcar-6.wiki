@@ -1,16 +1,16 @@
 ### 🎈<프리코스 2주차: 목표>
 >  ✅ 각종 컨벤션 지키기!
 >  ✅ 알맞은 주석 달기
->  ✅ 리팩토링 진행해보기
 >  ✅ 기능 별 커밋
->  ✅ 디자인패턴: MVC 패턴
+>  ✅ 디자인 패턴: MVC 패턴
+>  ✅ 리팩토링
 
 
 ### 🎈<프리코스 2주차: 새로 알게 된 것과 고민 거리들>
 
 ***
 #### 🍎기능 1. 쉼표로 분리하여 자동차 이름을 받아오는 기능에서
-* import camp.nextstep.edu.missionutils.Console의 readline()은 어떤 구조일까?
+* import camp.nextstep.edu.missionutils.Console의 readline()은 어떤 구조로 데이터를 받아올까?
 * String[]이냐 ArrayList냐 그것이 문제로다 - 배열과 List의 차이
 * TDD(Test Driven Develop)란?
 
