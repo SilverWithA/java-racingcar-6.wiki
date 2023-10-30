@@ -10,7 +10,7 @@
 
 ***
 #### 🍎기능 1. 쉼표로 분리하여 자동차 이름을 받아오는 기능에서
-* import camp.nextstep.edu.missionutils.Console의 readline()은 어떤 구조로 데이터를 받아올까?
+* [camp.nextstep.edu.missionutils.Console의 readLine()은 어떤 구조로 데이터를 받아올까?](https://github.com/SilverWithA/java-racingcar-6/wiki/camp.nextstep.edu.missionutils.Console%EC%9D%98-readline()%EC%9D%80-%EC%96%B4%EB%96%A4-%EA%B5%AC%EC%A1%B0%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EB%B0%9B%EC%95%84%EC%98%AC%EA%B9%8C%3F)
 * String[]이냐 ArrayList냐 그것이 문제로다 - 배열과 List의 차이
 * TDD(Test Driven Develop)란?
 
