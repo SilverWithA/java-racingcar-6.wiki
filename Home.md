@@ -59,12 +59,8 @@
 * [어떤 자료구조를 사용하는 것이 좋을까?:배열? ArrayList? HashMap? 그것이 문제로다](https://re-decor5213.tistory.com/69)
 * [static 키워드의 정확한 의미](https://re-decor5213.tistory.com/68)
 
-***
-
 #### 🍋 단위테스트
 * [ApplicationTest는 어떻게 고정된 랜덤값으로 코드를 테스트할까](https://devbasket.tistory.com/m/66)
-
-***
 
 #### 🍊컨벤션
 * [git 커밋 컨벤션: 어떤 커밋 메시지가 좋은 커밋 메시지일까?](https://re-decor5213.tistory.com/67) - [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153#goals)
