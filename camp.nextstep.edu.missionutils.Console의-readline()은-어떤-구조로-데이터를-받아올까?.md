@@ -54,3 +54,20 @@ dependencies {
 }
 ```
 [잡았다요놈](https://github.com/woowacourse-projects/mission-utils)
+
+살펴보면 Consloe은 일단 Scanner 객체를 사용하는 클래스였다.
+특이한 점이 있다면 `getInstance` 와 `isClosed` 였는데  
+
+간단히 살펴보면 scanner객체가 null이고 닫혀있으면(?) scanner객체를 만들어 값을 받을 수 있도록 작동하는 것 같다.
+
+(+) 여기서 `isClosed` 매서드 부분이 이해가 안되는 부분이 있는데 회고과정에서 더 뜯어보고 싶은 마음이
+
+
+***
+
+### 🚀 그래서 결론은
+Scanner 객체를 사용하는 Console은 Scanner의 nextLine()을 받아 사용하는 것을 확인해볼 수 있었다.
+nextLine()은 입력값을 String으로 받으니 Console 또한 그렇겠지!
+
+이렇게 감에 의존하지 않고 파고들어가는 과정이 지난하면서도 뭔가 이뤄냈구나 하는 마음이 들어 성취감이 드는 것 같다.
+물론 모르는 거 찾아봐야 할 것들이 차곡차곡 늘어가서 어깨가 더 무거워지지만 그것 또한 즐기면 그만 
